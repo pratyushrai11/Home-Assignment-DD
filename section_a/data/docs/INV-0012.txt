@@ -1,0 +1,18 @@
+TAX INVOICE
+Om Sai Gaskets
+Gat No. 801, Aurangabad
+GSTIN: 27MCCFJ5526J1ZT     State Code: 27
+Invoice No: OSG/26-27/131          Date: 05.08.26
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0011 ~
+----------------------------------------------------------------
+Sr  Description                     Qty      Ratc        Amount
+1   Valve Spring VS-7                400      24.75       9900.00
+2   Clutch Plate 200mm               500    1121.00    560,500.00
+3   Hex Bolt M8x40 (box of 100)       60     410.00      24600.00
+----------------------------------------------------------------
+Sub Total: 595000.00
+CGST @ 9%: 53550.00
+SGST @ 9%: 53550.00
+Grand Total: Rs. 702100.00
+Thank you for your business

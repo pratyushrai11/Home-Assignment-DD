@@ -1,0 +1,18 @@
+TAX INVOICE
+Deccan Auto Electricals
+Gat No. 465, Pune
+GSTIN: 27KVDCY3927C1ZW     State Code: 27
+Invoice No: DAE/26-27/776          Date: 13.09.26
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Rcf: PO-2026-0004
+----------------------------------------------------------------
+5r  Description                      Qty      Rate        Amount
+1   Oil Filter OF-22                  80     100.80      8,064.00
+2   Brake Pad Set BP-410             500     279.84    139,920.00
+3   Fuel Pump Assy FP-2              150    2350.00     352500.00
+----------------------------------------------------------------
+Sub Total: 500,484.00
+CGST @ 9%: 45,043.56
+SGST @ 9%: 45,043.56
+Grand Total: Rs. 590571.12
+Thank you for your business

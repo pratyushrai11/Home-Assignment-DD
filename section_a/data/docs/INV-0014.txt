@@ -1,0 +1,18 @@
+कर बीजक / TAX INVOICE
+विक्रेता / Supplier : Rajkot Pump Industries
+Plot 186, MIDC Industrial Areo, Nashik
+जीएसटीआईएन / GSTIN : 27TYZFG6252S1ZA    राज्य कोड / State Code: 27
+बीजक सं. / Inv No. : RPI/26-27/417        दिनांक / Dt : 2026-07-09
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0013
+--------------------------------------------------------------
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Clutch Plate 200mm | 500 | 1239.00 | 619500.00
+2 | Engine Mount EM-4 | 80 | 792.00 | 63360.00
+3 | Fuel Pump Assy FP-2 | 120 | 2,585.00 | 310,200.00
+--------------------------------------------------------------
+उप योग / Sub Total : 993,060.00
+सीजीएसटी / CGST @ 9% : 89375.40
+एसजीएसटी / SGST @ 9% : 89375.40
+कुल देय / Total Payable : ₹ 1171810.80
+Authorised Signatory

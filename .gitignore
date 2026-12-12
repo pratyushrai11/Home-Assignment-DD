@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+section_a/out/
+section_a/.fake_llm.pid
+section_b/runs/*/adapter_model.safetensors
+section_b/runs/*/*.bin
+*.zip
+.DS_Store

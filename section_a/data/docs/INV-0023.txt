@@ -1,0 +1,18 @@
+कर बीजक / TAX INVOICE
+विक्रेता / Supplier : Jai Hind Springs
+Plot 81, MIDC Industrial Area, Mumbai
+जीएसटीआईएन / GSTIN : 27TUGFH8135C1ZV    राज्य कोड / State Code: 27
+बीजक सं. / Inv N0. : JHS/26-27/972        दिनांक / Dt : 04-11-2026 .
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : 
+--------------------------------------------------------------
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Steering Rack Boot | 50 | 152.25 | 7,612.50 .
+2 | Wiper Motor 12V | 150 | 1,859.00 | 278850.00
+3 | Oil Filter OF-22 | 150 | 96.00 | 14400.00
+-------------------------------------------------------------- |
+उप योग / Sub Total : 300862.50 .
+सीजीएसटी / CGST @ 9% : 27077.63
+एसजीएसटी / SGST @ 9% : 27077.63
+कुल देय / Total Payablc : ₹ 355,017.76
+Authorised Signat0ry

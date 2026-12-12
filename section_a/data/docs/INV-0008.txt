@@ -1,0 +1,18 @@
+TAX lNVOICE
+Vidarbha Steel Stampings
+Gat No. 265, Nashik |
+GSTIN: 27ZPNFY4238G1Z7     State Code: 27
+Invoice No: VSS/26-27/610          Date: 06 Sep 2026 .
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0008
+----------------------------------------------------------------
+Sr  Description                     Qty      Rote        Amount
+1   Hex Bolt M8x40 (box of 100)      120     430.50     51,660.00
+2   Shock Absorber Front              50   2,062.50     103125.00
+3   CV Joint Outer                   250    1407.00     351750.00 |
+---------------------------------------------------------------- |
+Sub Total: 506535.00
+CGST @ 9%: 45,588.15
+SGST @ 9%: 45,588.15
+Grand Total: Rs. 597,711.30 '
+Thank you for your business

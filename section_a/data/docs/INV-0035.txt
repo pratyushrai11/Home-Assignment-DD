@@ -1,0 +1,17 @@
+कर बीजक / TAX INVOICE
+विक्रेता / Supplier : Deccan Auto Electricals
+Plot 152, MIDC Industrial Area, Aurangabad
+जीएसटीआईएन / GSTIN : 27KVDCY3927C1ZW    राज्य कोड / State Code: 27
+बीजक सं. / Inv No. : DAE/26-27/295        दिनांक / Dt : 27-09-2026
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.0. No : PO-2026-0034
+--------------------------------------------------------------
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt .
+1 | Alternator Pulley AP-6 | 80 | 271.89 | 21751.20 ~
+2 | Steering Rack Boot | 250 | 152.25 | 38062.50
+--------------------------------------------------------------
+उप योग / Sub Total : 59813.70
+सीजीएसटी / CGST @ 9% : 5,383.23
+एसजीएसटी / SGST @ 9% : 5383.23
+कुल देय / Total Payable : ₹ 70580.16
+Authorised Sígnatory '

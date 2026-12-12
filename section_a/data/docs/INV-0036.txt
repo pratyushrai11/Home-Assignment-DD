@@ -1,0 +1,17 @@
+|| TAX INVOICE ||  ORIGINAL FOR RECIPIENT
+ASHOKA LUBRICANTS  (Noida)
+GSTIN/UIN: 09MEAPJ5519H1Z8 |
+Invoice # AL/26-27/606   Dated 23 Jul 2026
+Your 0rder Ref: PO-2026-0035   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTION OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE    |
++----+------------------------------+-------+-----------+------+-------------+
+| 1  | Wheel Hub Nut M12            |   150 |     19.23 |  18% |     2884.50 |
+| 2  | CV Joint Outer               |   500 |   1407.00 |  18% |   703500.00 |
+| 3  | Alternator Pulley AP-6       |   250 |    251.75 |  18% |   62,937.50 |
+| 4  | Clutch Plate 200mm           |   500 |  1,298.00 |  18% |   649000.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Taxable Value: 1,418,322.00 .
+IGST @ 18%: 255297.96
+Invoice Tota1 (INR): 1673619.96
+E. & O.E.   Subject to  local jurisdíction |

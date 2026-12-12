@@ -1,0 +1,18 @@
+TAX  INV0ICE
+Lakshmi Auto Ancillaries
+Gat  No. 414, Hosur Rd
+GSTIN: 29LJGPK4435Z1ZR     State Code: 29
+Invoice No: LAA/26-27/931          Date: 20 Jul 2026
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3 ~
+PO Ref: PO-2026-0030 '
+----------------------------------------------------------------
+Sr  Description                     Qty      Rate        Amount
+1   Timing Belt 104T                  80     583.20     46,656.00 ~
+2   Brake Pad Set BP-410              80     240.00      19200.00
+3   Alternator Pulley AP-6           120     278.25      33390.00
+4   Air Filter AF-10                 150     145.20      21780.00 '
+----------------------------------------------------------------
+Sub Total: 121026.00
+IGST @ 18%: 21784.68
+Grand Total: Rs. 142,810.68
+Thank you for your business

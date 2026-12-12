@@ -1,0 +1,18 @@
+कर बीजक / TAX INVOlCE .
+विक्रेता / Supplier : Sahyadri Forgings
+Plot 54, MIDC Industrial Area, Pune
+जीएसटीआईएन / GSTIN : 27PUSFY5374L1ZK    राज्य कोड / State Code: 27 .
+बीजक सं. / Inv No. : SF/26-27/610        दिनांक / Dt : 2026-08-09
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0003
+--------------------------------------------------------------
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Tie Rod End TR-2 | 100 | 365.75 | 36575.00 ~
+2 | Engine Mount EM-4 | 500 | 792.00 | 396000.00
+3 | Wheel Hub Nut M12 | 250 | 19.69 | 4922.50 .
+-------------------------------------------------------------- |
+उप योग / Sub Total : 437,497.50
+सीजीएसटी / CGST @ 9% : 39,374.78 |
+एसजीएसटी / SGST @ 9% : 39374.78
+कुल देय / Total Payable : ₹ 516,247.06
+Authorised Signatory

@@ -1,0 +1,18 @@
+कर बीजक / TAX INVOICE
+विक्रेता / Supplier : Mahalaxmi Engineering
+Plot 14, MIDC Industrial Area, Mumbai
+जीएसटीआईएन / GSTIN : 27SJRFH8385Z1ZK    राज्य कोड / State Code: 27
+बीजक सं. / Inv No. : ME/26-27/121        दिनांक / Dt : 03 May 2026
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-9009
+--------------------------------------------------------------
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt |
+1 | Wiper Motor 12V | 50 | 1690.00 | 84,500.00
+2 | Gear Shaft 18T | 50 | 1,420.00 | 71000.00
+3 | Wheel Hub Nut M12 | 100 | 18.75 | 1,875.00
+--------------------------------------------------------------
+उप योग / Sub Total : 157375.00
+सीजीएसटी / CGST @ 9% : 14163.75
+एसजीएसटी / SGST @ 9% : 14163.75
+कुल देय / Total Payable : ₹ 185702.50 |
+Authorised Signatory

@@ -1,0 +1,16 @@
+TAX INVOICE
+Sharada Machining
+Gat No. 506, Bengaluru
+GSTIN: 29UJWFM3574G1ZI     State Code: 29 '
+Invoice No: SM/26-27/369          Date: 2026-08-04
+Bill  T0: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0037
+----------------------------------------------------------------
+Sr  Description                      Qty      Rate        Amount |
+1   Wheel Hub Nut M12                 40      17.81        712.40
+2   Ball Bearing 6204ZZ               20      74.00       1480.00
+----------------------------------------------------------------
+Sub Tota1: 2192.40
+IGST @ 18%: 394.63
+Grand Total: Rs. 2587.03
+Thank you for your business

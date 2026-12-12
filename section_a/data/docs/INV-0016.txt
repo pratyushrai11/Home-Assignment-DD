@@ -1,0 +1,18 @@
+TAX INVOICE
+Coimbatore Motor Parts
+Gat No. 39, Mumbai .
+G5TIN: 27KGYCZ4878Y1ZK     State Code: 27
+Invoice No: CMP/26-27/883          Date: 04.05.26
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Rcf: PO-2026-0015
+----------------------------------------------------------------
+Sr  Descriptíon                      Qty       Rate        Amount
+1   Oil Filter OF-22                 500      96.00     48,000.00
+2   Coolant Pump CP-5                150   1,960.00    294,000.00
+3   Clutch Plate 200mm               500    1239.00     619500.00 |
+----------------------------------------------------------------
+Sub Total: 961,500.00
+CGST @ 9%: 86535.00 ~
+SGST @ 9%: 86,535.00
+Grand Total: Rs. 1,134,570.00
+Thank you for your business '

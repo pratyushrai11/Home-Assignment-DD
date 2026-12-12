@@ -1,0 +1,17 @@
+|| TAX lNVOICE ||  ORIGINAL FOR  RECIPIENT
+NARMADA RUBBER WORKS  (Pune)
+GSTIN/UIN: 27DADFD3640P1Z4 ~
+lnvoice # NRW/26-27/911   Dated 19.09.26
+Your  Order Ref: PO-2026-0006   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+ ~
+| SL | DESCRIPTION OF GOODS         |  QTY  | RATE/UNlT | GST% |    VALUE    |
++----+------------------------------+-------+-----------+------+-------------+
+| 1  | CV Joint Outer               |   120 |   1474.00 |  18% |   176880.00 |
+| 2  | Spark Plug SP-9              |    40 |     60.90 |  18% |    2,436.00 | '
+| 3  | Brake Pad Set BP-410         |   265 |    252.00 |  18% |    66780.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Taxable Value: 246096.00
+CGST @ 9%: 22148.64
+SGST @ 9%: 22148.64
+Invoice Totol (INR): 290,393.28
+E. & O.E.   Subject to local jurisdiction

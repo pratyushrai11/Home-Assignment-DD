@@ -1,0 +1,18 @@
+TAX INVOICE |
+Rajkot Pump Industries ~
+Gat No. 166, Nashik
+GSTIN: 27TYZFG6252S1ZA     State Code: 27 ~
+Invoíce No: RPI/25-26/417          Date: 2026-02-11 ~
+Bi1l To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0025
+----------------------------------------------------------------
+Sr  Descriptíon                     Qty      Rate        Amount
+1   Spark Plug SP-9                  250      60.90      15225.00
+2   Oil Filter OF-22                  20      96.00       1920.00
+3   Steering Rack Boot               120     152.25      18270.00
+---------------------------------------------------------------- ~
+Sub Total: 35,415.00
+CGST @ 9%: 3187.35
+SGST @ 9%: 3187.35
+Grand Total: Rs. 41789.70 '
+Thank you for your business .

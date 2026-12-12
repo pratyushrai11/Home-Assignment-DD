@@ -1,0 +1,18 @@
+कर बीजक / TAX INVOICE
+विक्रेता / Supplier : Sudarshan Die Casting
+Pl0t 99, MIDC Industríal Area, Coimbatore
+जीएसटीआईएन / GSTIN : 33SNTCR5624S1Z7    राज्य कोड / State Code: 33
+बीजक सं. / Inv No. : SDC/26-27/460        दिनांक / Dt : 22/09/2026
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0017
+-------------------------------------------------------------- '
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Radiator Hose RH-3 | 120 | 231.00 | 27,720.00
+2 | Clutch Plate 200mm | 50 | 1298.00 | 64,900.00
+3 | Shock Absorber Front | 60 | 1875.00 | 112500.00
+-------------------------------------------------------------- |
+उप योग / Sub Total : 205,120.00
+सीजीएसटी / CGST @ 9% : 18460.80
+एसजीएसटी / SGST @ 9% : 18,460.80
+कुल देय / Total Payable : ₹ 242041.60
+Auth0rised Signatory

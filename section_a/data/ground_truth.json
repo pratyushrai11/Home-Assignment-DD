@@ -1,0 +1,847 @@
+{
+ "INV-0001": {
+  "vendor_id": "V003",
+  "vendor_name": "Kaveri Polymers",
+  "invoice_no": "KP/26-27/887",
+  "po_id": "PO-2026-0001",
+  "po_printed": "PO-2026-0001",
+  "note": "clean, Maharashtra vendor, CGST+SGST",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0001"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 456153.31,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0002": {
+  "vendor_id": "V024",
+  "vendor_name": "Lakshmi Auto Ancillaries",
+  "invoice_no": "LAA/26-27/414",
+  "po_id": "PO-2026-0002",
+  "po_printed": "PO-2026-0002",
+  "note": "clean, other-state vendor, IGST",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0002"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 130116.24,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0003": {
+  "vendor_id": "V004",
+  "vendor_name": "Sahyadri Forgings",
+  "invoice_no": "SF/26-27/610",
+  "po_id": "PO-2026-0003",
+  "po_printed": "PO-2026-0003",
+  "note": "clean, Hindi labels",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0003"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 516247.05,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0004": {
+  "vendor_id": "V005",
+  "vendor_name": "Deccan Auto Electricals",
+  "invoice_no": "DAE/26-27/776",
+  "po_id": "PO-2026-0004",
+  "po_printed": "PO-2026-0004",
+  "note": "line 2 unit price +6% over PO",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0004"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 581225.52,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0005": {
+  "vendor_id": "V006",
+  "vendor_name": "Bharat Bearings Co",
+  "invoice_no": "BBC/26-27/912",
+  "po_id": "PO-2026-0005",
+  "po_printed": "PO-2026-0005",
+  "note": "line 1 price +1.5% (inside 2% tolerance): matched, pay PO price",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0005"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 187839.48,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0006": {
+  "vendor_id": "V007",
+  "vendor_name": "Narmada Rubber Works",
+  "invoice_no": "NRW/26-27/911",
+  "po_id": "PO-2026-0006",
+  "po_printed": "PO-2026-0006",
+  "note": "line 3 invoiced qty 15 more than received",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0006"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 285932.88,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0007": {
+  "vendor_id": "V008",
+  "vendor_name": "Tapi Fasteners",
+  "invoice_no": "TF/26-27/163",
+  "po_id": "PO-2026-0007",
+  "po_printed": "PO-2026-0007",
+  "note": "price and qty exceptions",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0007"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01",
+    "E02"
+   ],
+   "payable_amount_inr": 552144.42,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0008": {
+  "vendor_id": "V010",
+  "vendor_name": "Vidarbha Steel Stampings",
+  "invoice_no": "VSS/26-27/610",
+  "po_id": "PO-2026-0008",
+  "po_printed": "PO-2026-0008",
+  "note": "PO exists, no GRN yet",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [],
+  "expected": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0009": {
+  "vendor_id": "V012",
+  "vendor_name": "Mahalaxmi Engineering",
+  "invoice_no": "ME/26-27/121",
+  "po_id": null,
+  "po_printed": "PO-2026-9009",
+  "note": "PO on invoice not in ERP",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [],
+  "expected": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0010": {
+  "vendor_id": "V013",
+  "vendor_name": "Pratik Hydraulics",
+  "invoice_no": "PH/26-27/748",
+  "po_id": "PO-2026-0009",
+  "po_printed": "PO-2026-0009",
+  "note": "Maharashtra vendor charged IGST",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0008"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E04"
+   ],
+   "payable_amount_inr": 577378.72,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0011": {
+  "vendor_id": "V009",
+  "vendor_name": "Konkan Filters",
+  "invoice_no": "KF/26-27/296",
+  "po_id": "PO-2026-0010",
+  "po_printed": "PO-2026-0010",
+  "note": "vendor GSTIN checksum invalid",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0009"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E05"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": false
+  }
+ },
+ "INV-0012": {
+  "vendor_id": "V011",
+  "vendor_name": "Om Sai Gaskets",
+  "invoice_no": "OSG/26-27/131",
+  "po_id": "PO-2026-0011",
+  "po_printed": "PO-2026-0011",
+  "note": "vendor is blocked",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0010"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E07"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0013": {
+  "vendor_id": "V014",
+  "vendor_name": "Rajkot Pump Industries",
+  "invoice_no": "RPI/26-27/417",
+  "po_id": "PO-2026-0012",
+  "po_printed": "PO-2026-0012",
+  "note": "same invoice number re-submitted (first copy)",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0011"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0014": {
+  "vendor_id": "V014",
+  "vendor_name": "Rajkot Pump Industries",
+  "invoice_no": "RPI/26-27/417",
+  "po_id": "PO-2026-0013",
+  "po_printed": "PO-2026-0013",
+  "note": "same invoice number re-submitted (second copy)",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0012"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0015": {
+  "vendor_id": "V015",
+  "vendor_name": "Chennai Brake Systems",
+  "invoice_no": "CBS/26-27/750",
+  "po_id": "PO-2026-0014",
+  "po_printed": "PO-2026-0014",
+  "note": "two partial GRNs add up to full; 28% GST",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0013",
+   "GRN-2026-0014"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 915406.08,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0016": {
+  "vendor_id": "V016",
+  "vendor_name": "Coimbatore Motor Parts",
+  "invoice_no": "CMP/26-27/883",
+  "po_id": "PO-2026-0015",
+  "po_printed": "PO-2026-0015",
+  "note": "GRN short by 10 on line 1, invoice bills full",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0015"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 1133437.2,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0017": {
+  "vendor_id": "V017",
+  "vendor_name": "Delhi Auto Components",
+  "invoice_no": "DAC/26-27/369",
+  "po_id": "PO-2026-0016",
+  "po_printed": "PO-2026-0016",
+  "note": "lines at 18% and 28% GST",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0016"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 92936.8,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0018": {
+  "vendor_id": "V025",
+  "vendor_name": "Sudarshan Die Casting",
+  "invoice_no": "SDC/26-27/460",
+  "po_id": "PO-2026-0017",
+  "po_printed": "PO-2026-0017",
+  "note": "other-state vendor charged CGST+SGST",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0017"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E04"
+   ],
+   "payable_amount_inr": 242041.6,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0019": {
+  "vendor_id": "V033",
+  "vendor_name": "Hosur Alloy Wheels",
+  "invoice_no": "HAW/26-27/462",
+  "po_id": "PO-2026-0018",
+  "po_printed": "PO-2026-0018",
+  "note": "blocked vendor and wrong tax type",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0018"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E04",
+    "E07"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0020": {
+  "vendor_id": "V019",
+  "vendor_name": "Hyderabad Electro Parts",
+  "invoice_no": "HEP/26-27/256",
+  "po_id": "PO-2026-0019",
+  "po_printed": "PO-2026-0019",
+  "note": "billed less qty and lower price than PO: matched, pay invoiced",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0019"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 92744.17,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0021": {
+  "vendor_id": "V020",
+  "vendor_name": "Noida Wiring Harness",
+  "invoice_no": "NWH/26-27/663",
+  "po_id": "PO-2026-0020",
+  "po_printed": "PO-2026-0020",
+  "note": "unreadable scan",
+  "has_doc": true,
+  "garbled": true,
+  "grn_ids": [
+   "GRN-2026-0020"
+  ]
+ },
+ "INV-0022": {
+  "vendor_id": "V021",
+  "vendor_name": "Annapurna Packaging",
+  "invoice_no": "AP/26-27/632",
+  "po_id": "PO-2026-0021",
+  "po_printed": "PO-2026-0021",
+  "note": "invoice row exists but no document",
+  "has_doc": false,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0021"
+  ]
+ },
+ "INV-0023": {
+  "vendor_id": "V022",
+  "vendor_name": "Jai Hind Springs",
+  "invoice_no": "JHS/26-27/972",
+  "po_id": null,
+  "po_printed": null,
+  "note": "PO reference missing from invoice text -> PO cannot be found",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [],
+  "expected": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0024": {
+  "vendor_id": "V003",
+  "vendor_name": "Kaveri Polymers",
+  "invoice_no": "KP/26-27/946",
+  "po_id": "PO-2026-0023",
+  "po_printed": "PO-2026-0023",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0023"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 319768.2,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0025": {
+  "vendor_id": "V003",
+  "vendor_name": "Kaveri Polymers",
+  "invoice_no": "KP/26-27/118",
+  "po_id": "PO-2026-0024",
+  "po_printed": "PO-2026-0024",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0024"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 210228.8,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0026": {
+  "vendor_id": "V014",
+  "vendor_name": "Rajkot Pump Industries",
+  "invoice_no": "RPI/25-26/417",
+  "po_id": "PO-2026-0025",
+  "po_printed": "PO-2026-0025",
+  "note": "same number pattern but FY 2025-26: not a duplicate",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0025"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 41789.7,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0027": {
+  "vendor_id": "V018",
+  "vendor_name": "Gurugram Precision",
+  "invoice_no": "GP/26-27/371",
+  "po_id": "PO-2026-0026",
+  "po_printed": "PO-2026-0026",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0026"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 208435.2,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0028": {
+  "vendor_id": "V037",
+  "vendor_name": "Vaishnavi Engineering",
+  "invoice_no": "VE/26-27/125",
+  "po_id": "PO-2026-0027",
+  "po_printed": "PO-2026-0027",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0027",
+   "GRN-2026-0028"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 107421.3,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0029": {
+  "vendor_id": "V040",
+  "vendor_name": "Akshar Plastics",
+  "invoice_no": "AP/26-27/312",
+  "po_id": "PO-2026-0028",
+  "po_printed": "PO-2026-0028",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0029",
+   "GRN-2026-0030"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 1235035.2,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0030": {
+  "vendor_id": "V023",
+  "vendor_name": "Sharada Machining",
+  "invoice_no": "SM/26-27/865",
+  "po_id": "PO-2026-0029",
+  "po_printed": "PO-2026-0029",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0031",
+   "GRN-2026-0032"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 296557.6,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0031": {
+  "vendor_id": "V024",
+  "vendor_name": "Lakshmi Auto Ancillaries",
+  "invoice_no": "LAA/26-27/931",
+  "po_id": "PO-2026-0030",
+  "po_printed": "PO-2026-0030",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0033"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 138732.6,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0032": {
+  "vendor_id": "V006",
+  "vendor_name": "Bharat Bearings Co",
+  "invoice_no": "BBC/26-27/280",
+  "po_id": "PO-2026-0031",
+  "po_printed": "PO-2026-0031",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0034"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 686913.4,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0033": {
+  "vendor_id": "V038",
+  "vendor_name": "Pune Spark Tech",
+  "invoice_no": "PST/26-27/235",
+  "po_id": "PO-2026-0032",
+  "po_printed": "PO-2026-0032",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0035"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 442110.6,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0034": {
+  "vendor_id": "V026",
+  "vendor_name": "Swastik Belts",
+  "invoice_no": "SB/26-27/849",
+  "po_id": "PO-2026-0033",
+  "po_printed": "PO-2026-0033",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0036"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 117417.08,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0035": {
+  "vendor_id": "V005",
+  "vendor_name": "Deccan Auto Electricals",
+  "invoice_no": "DAE/26-27/295",
+  "po_id": "PO-2026-0034",
+  "po_printed": "PO-2026-0034",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0037"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 68678.95,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0036": {
+  "vendor_id": "V032",
+  "vendor_name": "Ashoka Lubricants",
+  "invoice_no": "AL/26-27/606",
+  "po_id": "PO-2026-0035",
+  "po_printed": "PO-2026-0035",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0038"
+  ],
+  "expected": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 1673368.62,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0037": {
+  "vendor_id": "V006",
+  "vendor_name": "Bharat Bearings Co",
+  "invoice_no": "BBC/26-27/855",
+  "po_id": "PO-2026-0036",
+  "po_printed": "PO-2026-0036",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0039",
+   "GRN-2026-0040"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 76884.08,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0038": {
+  "vendor_id": "V023",
+  "vendor_name": "Sharada Machining",
+  "invoice_no": "SM/26-27/369",
+  "po_id": "PO-2026-0037",
+  "po_printed": "PO-2026-0037",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0041",
+   "GRN-2026-0042"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 2587.03,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0039": {
+  "vendor_id": "V025",
+  "vendor_name": "Sudarshan Die Casting",
+  "invoice_no": "SDC/26-27/436",
+  "po_id": "PO-2026-0038",
+  "po_printed": "PO-2026-0038",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0043",
+   "GRN-2026-0044"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 1220110.56,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0040": {
+  "vendor_id": "V004",
+  "vendor_name": "Sahyadri Forgings",
+  "invoice_no": "SF/26-27/778",
+  "po_id": "PO-2026-0039",
+  "po_printed": "PO-2026-0039",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0045"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 54563.2,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  }
+ },
+ "INV-0041": {
+  "vendor_id": "V029",
+  "vendor_name": "Indus Gear Works",
+  "invoice_no": "IGW/26-27/424",
+  "po_id": "PO-2026-0040",
+  "po_printed": "PO-2026-0040",
+  "note": "",
+  "has_doc": true,
+  "garbled": false,
+  "grn_ids": [
+   "GRN-2026-0046"
+  ],
+  "expected": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 146786.1,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  }
+ }
+}

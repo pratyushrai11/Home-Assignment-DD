@@ -1,0 +1,17 @@
+|| TAX INVOICE ||  0RIGINAL FOR RECIPIENT
+CHENNAI BRAKE SYSTEMS  (Aurangabad)
+GSTIN/UIN: 27YLNFH1778T1ZZ
+Invoice # CBS/26-27/750   Dated 2026-09-05
+Your Order Ref: PO-2026-0014   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3) ~
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTI0N OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE    |
++----+------------------------------+-------+-----------+------+-------------+ ~
+| 1  | Ball Bearing 6204ZZ          |    50 |     77.70 |  28% |    3,885.00 |
+| 2  | Spark Plug SP-9              |    20 |     63.80 |  28% |     1276.00 |
+| 3  | Gear Shaft 18T               |   500 |  1,420.00 |  28% |  710,000.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Taxable Value: 715,161.00
+CGST @ 14%: 100,122.54 ~
+SGST @ 14%: 100122.54
+Invoice Total (INR): 915406.08
+E. & O.E.   5ubject to local jurisdiction

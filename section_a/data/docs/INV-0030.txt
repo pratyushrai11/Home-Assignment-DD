@@ -1,0 +1,17 @@
+|| TAX INVOICE ||  ORIGINAL FOR RECIPIENT
+SHARADA MACHINING  (Bengaluru)
+GSTIN/UIN: 29UJWFM3574G1ZI
+Invoice # SM/26-27/865   Dated 06/10/2026
+Your  Order Ref: PO-2026-0029   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTION OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE     |
++----+------------------------------+-------+-----------+------+-------------+
+| 1  | Timing Belt 104T             |   150 |    567.00 |  18% |    85050.00 |
+| 2  | Alternator Pulley AP-6       |    80 |    291.50 |  18% |    23320.00 |
+| 3  | Air Filter AF-10             |   500 |    145.20 |  18% |   72,600.00 |
+| 4  | CV Joint Outer               |    50 |   1407.00 |  18% |   70,350.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Taxable Value: 251,320.00
+IGST @ 18%: 45237.60
+Invoice Total (INR): 296,557.60
+E. &  O.E.   Subject to local jurisdiction

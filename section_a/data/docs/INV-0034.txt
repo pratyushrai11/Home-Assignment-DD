@@ -1,0 +1,16 @@
+TAX INVOICE
+Swastik Belts
+Gat No. 585, Coimbatore
+GSTIN: 33WLSPN1660P1ZV     State Code: 33
+Invoice No: SB/26-27/849          Date: 12/09/2026 |
+Bíll To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0033
+----------------------------------------------------------------
+Sr  Description                     Qty       Rate        Amount
+1   Tie Rod End TR-2                 250     385.00     96,250.00
+2   Ball Bearing 6204ZZ               40      81.40      3,256.00
+----------------------------------------------------------------
+Sub Total: 99506.00
+IGST @ 18%: 17,911.08
+Grand Total: Rs. 117417.08
+Thank you for your business

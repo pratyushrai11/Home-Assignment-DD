@@ -1,0 +1,17 @@
+|| TAX INVOICE ||  ORIGINAL FOR RECIPlENT ~
+PUNE SPARK TECH  (Chennai)
+G5TIN/UIN: 33RDBCU6351G1ZV
+Invoice # PST/26-27/235   Doted 03.09.26
+Your Order Ref: PO-2026-0032   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTlON OF GOODS         |  QTY  | RATE/UNIT | GST% |     VALUE    |
++----+------------------------------+-------+-----------+------+-------------+ |
+| 1  | Coolant Pump CP-5            |    20 |  1,960.00 |  18% |    39200.00 |
+| 2  | Oil Filter OF-22             |   120 |     96.00 |  18% |   11,520.00 |
+| 3  | Brake Disc 240mm             |   150 |    940.50 |  18% |  141,075.00 |
+| 4  | Tie Rod End TR-2             |   500 |    365.75 |  18% |  182,875.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Taxable Value: 374,670.00
+IGST @ 18%: 67440.60
+Invoice Total (INR): 442,110.60
+E. & O.E.   Subject to local jurisdiction

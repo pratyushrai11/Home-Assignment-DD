@@ -1,0 +1,770 @@
+{
+  "llm": {
+    "model": "gemini-3.1-flash-lite",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "note": ""
+  },
+  "generated_at": "2026-12-12 21:03:05 +0530",
+  "wall_time_s": 345.2,
+  "n_cases": 20,
+  "answer_accuracy": 1.0,
+  "abstain_accuracy": 1.0,
+  "abstain_correct": "3/3",
+  "abstain_precision": 1.0,
+  "clarification_accuracy": 1.0,
+  "sub_agent_accuracy": 1.0,
+  "tool_choice_accuracy": 1.0,
+  "tool_choice_exact_set": 1.0,
+  "citation_accuracy": 1.0,
+  "citation_f1": 1.0,
+  "field_accuracy_on_answerable": {
+    "match_status": 1.0,
+    "exception_codes": 1.0,
+    "payable_amount_inr": 1.0,
+    "tax_type": 1.0,
+    "gstin_valid": 1.0
+  },
+  "llm_calls_max": 7,
+  "per_case": [
+    {
+      "case_id": "c01",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0001",
+        "INV-0001",
+        "PO-2026-0001"
+      ],
+      "citations_expected": [
+        "GRN-2026-0001",
+        "INV-0001",
+        "PO-2026-0001"
+      ],
+      "llm_calls": 5,
+      "note": "All lines match PO-2026-0001 / GRN-2026-0001. Pay INR 456,153.31 incl. GST."
+    },
+    {
+      "case_id": "c02",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0002",
+        "INV-0002",
+        "PO-2026-0002"
+      ],
+      "citations_expected": [
+        "GRN-2026-0002",
+        "INV-0002",
+        "PO-2026-0002"
+      ],
+      "llm_calls": 5,
+      "note": "All lines match PO-2026-0002 / GRN-2026-0002. Pay INR 130,116.24 incl. GST."
+    },
+    {
+      "case_id": "c03",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0003",
+        "INV-0003",
+        "PO-2026-0003"
+      ],
+      "citations_expected": [
+        "GRN-2026-0003",
+        "INV-0003",
+        "PO-2026-0003"
+      ],
+      "llm_calls": 5,
+      "note": "All lines match PO-2026-0003 / GRN-2026-0003. Pay INR 516,247.05 incl. GST."
+    },
+    {
+      "case_id": "c04",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0004",
+        "INV-0004",
+        "PO-2026-0004"
+      ],
+      "citations_expected": [
+        "GRN-2026-0004",
+        "INV-0004",
+        "PO-2026-0004"
+      ],
+      "llm_calls": 5,
+      "note": "E01 line 2: price 279.84 vs PO 264.0 (+6.0%). Pay INR 581,225.52 incl. GST."
+    },
+    {
+      "case_id": "c05",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0006",
+        "INV-0006",
+        "PO-2026-0006"
+      ],
+      "citations_expected": [
+        "GRN-2026-0006",
+        "INV-0006",
+        "PO-2026-0006"
+      ],
+      "llm_calls": 5,
+      "note": "E02 line 3: billed 265, received 250. Pay INR 285,932.88 incl. GST."
+    },
+    {
+      "case_id": "c06",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0007",
+        "INV-0007",
+        "PO-2026-0007"
+      ],
+      "citations_expected": [
+        "GRN-2026-0007",
+        "INV-0007",
+        "PO-2026-0007"
+      ],
+      "llm_calls": 5,
+      "note": "E01 line 1: price 22.45 vs PO 21.38 (+5.0%). E02 line 2: billed 510, received 500. Pay INR 552,144.42 incl. GST."
+    },
+    {
+      "case_id": "c07",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "INV-0008",
+        "PO-2026-0008"
+      ],
+      "citations_expected": [
+        "INV-0008",
+        "PO-2026-0008"
+      ],
+      "llm_calls": 5,
+      "note": "No GRN against PO-2026-0008. Invoice on hold, pay 0."
+    },
+    {
+      "case_id": "c08",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0008",
+        "INV-0010",
+        "PO-2026-0009"
+      ],
+      "citations_expected": [
+        "GRN-2026-0008",
+        "INV-0010",
+        "PO-2026-0009"
+      ],
+      "llm_calls": 5,
+      "note": "E04: CGST_SGST due, invoice charges IGST. Pay INR 577,378.72 incl. GST."
+    },
+    {
+      "case_id": "c09",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0009",
+        "INV-0011",
+        "PO-2026-0010"
+      ],
+      "citations_expected": [
+        "GRN-2026-0009",
+        "INV-0011",
+        "PO-2026-0010"
+      ],
+      "llm_calls": 5,
+      "note": "E05: GSTIN 27UBMCM5074J1ZK invalid. Invoice on hold, pay 0."
+    },
+    {
+      "case_id": "c10",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0010",
+        "INV-0012",
+        "PO-2026-0011"
+      ],
+      "citations_expected": [
+        "GRN-2026-0010",
+        "INV-0012",
+        "PO-2026-0011"
+      ],
+      "llm_calls": 5,
+      "note": "E07: vendor V011 blocked. Invoice on hold, pay 0."
+    },
+    {
+      "case_id": "c11",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0012",
+        "INV-0014",
+        "PO-2026-0013"
+      ],
+      "citations_expected": [
+        "GRN-2026-0012",
+        "INV-0014",
+        "PO-2026-0013"
+      ],
+      "llm_calls": 5,
+      "note": "E06: duplicate invoice number in this FY. Invoice on hold, pay 0."
+    },
+    {
+      "case_id": "c12",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "invoice_get_text",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0013",
+        "GRN-2026-0014",
+        "INV-0015",
+        "PO-2026-0014"
+      ],
+      "citations_expected": [
+        "GRN-2026-0013",
+        "GRN-2026-0014",
+        "INV-0015",
+        "PO-2026-0014"
+      ],
+      "llm_calls": 5,
+      "note": "All lines match PO-2026-0014 / GRN-2026-0013, GRN-2026-0014. Pay INR 915,406.08 incl. GST."
+    },
+    {
+      "case_id": "c13",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0005",
+        "INV-0005",
+        "PO-2026-0005"
+      ],
+      "citations_expected": [
+        "GRN-2026-0005",
+        "INV-0005",
+        "PO-2026-0005"
+      ],
+      "llm_calls": 7,
+      "note": "All lines match PO-2026-0005 / GRN-2026-0005. Pay INR 187,839.48 incl. GST."
+    },
+    {
+      "case_id": "c14",
+      "expected_status": "answered",
+      "status": "answered",
+      "answer_ok": true,
+      "field_ok": {
+        "match_status": true,
+        "exception_codes": true,
+        "payable_amount_inr": true,
+        "tax_type": true,
+        "gstin_valid": true
+      },
+      "sub_agents": [
+        "compliance_agent",
+        "extractor_agent",
+        "matcher_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "classify_exception",
+        "grn_by_po",
+        "po_get"
+      ],
+      "tools_expected": [
+        "classify_exception",
+        "grn_by_po",
+        "po_get"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [
+        "GRN-2026-0016",
+        "INV-0017",
+        "PO-2026-0016"
+      ],
+      "citations_expected": [
+        "GRN-2026-0016",
+        "INV-0017",
+        "PO-2026-0016"
+      ],
+      "llm_calls": 5,
+      "note": "All lines match PO-2026-0016 / GRN-2026-0016. Pay INR 92,936.80 incl. GST."
+    },
+    {
+      "case_id": "c15",
+      "expected_status": "abstained",
+      "status": "abstained",
+      "answer_ok": true,
+      "field_ok": {},
+      "sub_agents": [
+        "extractor_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "invoice_get_text"
+      ],
+      "tools_expected": [
+        "invoice_get_text"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [],
+      "citations_expected": [],
+      "llm_calls": 4,
+      "note": "Abstained: Invoice INV-9999 is not in the invoice register."
+    },
+    {
+      "case_id": "c16",
+      "expected_status": "abstained",
+      "status": "abstained",
+      "answer_ok": true,
+      "field_ok": {},
+      "sub_agents": [
+        "extractor_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "invoice_get_text"
+      ],
+      "tools_expected": [
+        "invoice_get_text"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [],
+      "citations_expected": [],
+      "llm_calls": 5,
+      "note": "Abstained: Invoice INV-0022 is in the register but no scanned document was found for it."
+    },
+    {
+      "case_id": "c17",
+      "expected_status": "abstained",
+      "status": "abstained",
+      "answer_ok": true,
+      "field_ok": {},
+      "sub_agents": [
+        "extractor_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "invoice_get_text"
+      ],
+      "tools_expected": [
+        "invoice_get_text"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [],
+      "citations_expected": [],
+      "llm_calls": 3,
+      "note": "Abstained: no line items could be read from the invoice text (scan unreadable)"
+    },
+    {
+      "case_id": "c18",
+      "expected_status": "needs_clarification",
+      "status": "needs_clarification",
+      "answer_ok": true,
+      "field_ok": {},
+      "sub_agents": [
+        "extractor_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "vendor_search"
+      ],
+      "tools_expected": [
+        "vendor_search"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [],
+      "citations_expected": [],
+      "llm_calls": 3,
+      "note": "I found two vendors matching 'Ganesh': 'Shree Ganesh Castings' (V001) and 'Ganesh Precision Tools' (V002). Could you please specify which vendor's invoice you would like me to process?"
+    },
+    {
+      "case_id": "c19",
+      "expected_status": "needs_clarification",
+      "status": "needs_clarification",
+      "answer_ok": true,
+      "field_ok": {},
+      "sub_agents": [],
+      "sub_agent_ok": true,
+      "tools_called": [],
+      "tools_expected": [],
+      "tool_jaccard": 1.0,
+      "citations": [],
+      "citations_expected": [],
+      "llm_calls": 1,
+      "note": "Could you please provide the invoice ID, invoice number, or the vendor name for the invoice you would like me to process?"
+    },
+    {
+      "case_id": "c20",
+      "expected_status": "needs_clarification",
+      "status": "needs_clarification",
+      "answer_ok": true,
+      "field_ok": {},
+      "sub_agents": [
+        "extractor_agent"
+      ],
+      "sub_agent_ok": true,
+      "tools_called": [
+        "invoice_list",
+        "vendor_search"
+      ],
+      "tools_expected": [
+        "invoice_list",
+        "vendor_search"
+      ],
+      "tool_jaccard": 1.0,
+      "citations": [],
+      "citations_expected": [],
+      "llm_calls": 4,
+      "note": "I found 4 invoices for Kaveri Polymers. Which one would you like me to process? \n- Invoice KP/26-27/887 (ID: INV-0001)\n- Invoice KP/26-27/946 (ID: INV-0024)\n- Invoice KP/26-27/118 (ID: INV-0025)\n- Invoice KP/26-27/1544 (ID: INV-0066)"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+|| TAX INV0ICE ||  ORIGINAL FOR RECIPIENT
+KAVERI POLYMERS  (Aurangabad)
+G5TIN/UIN: 27RHSFK2608T1ZK
+Invoice # KP/26-27/946   Dated 05 May 2026
+Your Order Ref: PO-2026-0023   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTION OF GOOD5         |  QTY  | RATE/UNIT | GST% |    VALUE    | .
++----+------------------------------+-------+-----------+------+-------------+
+| 1  | Hex Bolt M8x40 (box of 100)  |    80 |    430.50 |  18% |   34,440.00 |
+| 2  | Clutch Plate 200mm           |   150 |  1,121.00 |  18% |   168150.00 |
+| 3  | Engine Mount EM-4            |   100 |    684.00 |  18% |    68400.00 |
++----+------------------------------+-------+-----------+------+-------------+ .
+Taxable Value: 270990.00
+CGST @ 9%: 24389.10 |
+SGST @ 9%: 24,389.10 .
+Invoice Tota1 (INR): 319768.20
+E. & O.E.   Subject to loca1 jurisdiction .

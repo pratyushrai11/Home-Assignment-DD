@@ -1,0 +1,18 @@
+TAX INVOICE
+Hosur Alloy Wheels
+Gat No. 45, Hyderabad
+GSTIN: 36TKVFV8151H1ZD     State Code: 36
+Invoice No: HAW/26-27/462          Date: 2026-05-11 |
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3 |
+PO Ref: PO-2026-0018
+----------------------------------------------------------------
+5r  Descripti0n                     Qty      Rate        Amount
+1   Brake Pad Set BP-410             120     264.00     31,680.00
+2   Clutch Plate 200mm                60   1,239.00      74340.00
+3   Brake Disc 240mm                 500   1,039.50     519750.00
+----------------------------------------------------------------
+Sub Total: 625770.00
+CGST @ 9%: 56,319.30
+SGST @ 9%: 56319.30
+Grand Total: Rs. 738,408.60
+Thonk you for your business

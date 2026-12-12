@@ -1,0 +1,17 @@
+कर बीजक / TAX INVOICE
+विक्रेता / Supplier : Indus Gear Works '
+P1ot 170, MIDC Industrial Area, New Delhi
+जीएसटीआईएन / GSTIN : 07DLMFF1904X1ZX    राज्य कोड / State Code: 07
+बीजक सं. / Inv No. : IGW/26-27/424        दिनांक / Dt : 2026-09-28
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0040
+--------------------------------------------------------------
+क्र. | विवरण / Itcm | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Wheel Hub Nut M12 | 100 | 18.75 | 1875.00
+2 | Engine Mount EM-4 | 60 | 792.00 | 47,520.00
+3 | Shock Absorber Front | 40 | 1,875.00 | 75000.00
+--------------------------------------------------------------
+उप योग / Sub Total : 124,395.00
+आईजीएसटी / IGST @ 18% : 22,391.10
+कुल देय / Total Payable : ₹ 146786.10
+Authorised Signatory '

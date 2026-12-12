@@ -1,0 +1,18 @@
+TAX INVOlCE
+Tapi Fasteners
+Gat No. 778, Aurangabad
+GSTIN: 27PWJPT9549X1ZC     State Code: 27
+Invoice No: TF/26-27/163          Date: 2026-09-19
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0007
+----------------------------------------------------------------
+Sr  Description                      Qty      Rate         Amount
+1   Valve Spring VS-7                 50      22.45       1122.50
+2   Alternator Pulley AP-6           510     291.50    148,665.00
+3   Wiper Motor 12V                  200   1,605.50    321,100.00
+---------------------------------------------------------------- ~
+Sub Total: 470887.50
+CGST @ 9%: 42,379.88 '
+SGST @ 9%: 42379.88 .
+Grand Total: Rs. 555647.26
+Thank you for your business

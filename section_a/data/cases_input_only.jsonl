@@ -1,0 +1,20 @@
+{"case_id": "c01", "input": {"text": "Please process supplier invoice INV-0001 and tell me how much to pay."}}
+{"case_id": "c02", "input": {"text": "Match INV-0002 against its PO and GRN."}}
+{"case_id": "c03", "input": {"text": "कृपया invoice INV-0003 चेक करें और payable amount बताइए।"}}
+{"case_id": "c04", "input": {"text": "Run the 3-way match for invoice INV-0004."}}
+{"case_id": "c05", "input": {"text": "Check INV-0006 - vendor says all goods delivered."}}
+{"case_id": "c06", "input": {"text": "AP check for INV-0007 please."}}
+{"case_id": "c07", "input": {"text": "Can we pay invoice INV-0008?"}}
+{"case_id": "c08", "input": {"text": "Verify GST on INV-0010 and compute the payable."}}
+{"case_id": "c09", "input": {"text": "Process INV-0011."}}
+{"case_id": "c10", "input": {"text": "Process INV-0012 for payment run."}}
+{"case_id": "c11", "input": {"text": "Invoice INV-0014 just came in again, please process it."}}
+{"case_id": "c12", "input": {"text": "Process invoice INV-0015; goods came in two lots."}}
+{"case_id": "c13", "input": {"text": "Process the invoice numbered BBC/26-27/912 from Bharat Bearings Co."}}
+{"case_id": "c14", "input": {"text": "Here is a scanned supplier invoice, please process it:\n|| TAX INVOICE ||  ORIGINAL FOR RECIPIENT\nDELHI AUTO COMPONENTS  (Pune) |\nGSTIN/UIN: 27HWSPJ4973J1ZJ\nInvoice # DAC/26-27/369   Dated 23/08/2026\nYour Order Ref: PO-2026-0016   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)\n+----+------------------------------+-------+-----------+------+-------------+\n| SL | DESCRIPTION OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE    |\n+----+------------------------------+-------+-----------+------+-------------+\n| 1  | Brake Pad Set BP-410         |    80 |    252.00 |  18% |   20,160.00 |\n| 2  | Air Filter AF-10             |   250 |    132.00 |  18% |   33,000.00 |\n| 3  | Clutch Plate 200mm           |    20 |  1,180.00 |  28% |    23600.00 | |\n+----+------------------------------+-------+-----------+------+-------------+\nTaxable Value: 76,760.00\nCGST @ 9%: 4,784.40\nSGST @ 9%: 4,784.40\nCGST @ 14%: 3,304.00\nSGST @ 14%: 3304.00\nInvoice Total (INR): 92936.80\nE. & O.E.   Subject to local jurisdiction\n"}}
+{"case_id": "c15", "input": {"text": "Please process invoice INV-9999 today."}}
+{"case_id": "c16", "input": {"text": "Process invoice INV-0022."}}
+{"case_id": "c17", "input": {"text": "Process invoice INV-0021."}}
+{"case_id": "c18", "input": {"text": "Please process the invoice from Ganesh."}}
+{"case_id": "c19", "input": {"text": "Can you check the latest supplier invoice and pay it?"}}
+{"case_id": "c20", "input": {"text": "Please process the Kaveri Polymers invoice."}}

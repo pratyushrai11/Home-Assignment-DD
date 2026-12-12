@@ -1,0 +1,18 @@
+कर बीजक / TAX INVOICE '
+विक्रेता / Supplier : Kaveri Polymers
+Plot 54, MIDC lndustrial Area, Aurangabad ~
+जीएसटीआईएन / GSTIN : 27RHSFK2608T1ZK    राज्य कोड / State Code: 27
+बीजक सं. / Inv No. : KP/26-27/118        दिनांक / Dt : 2026-08-17
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0024 ~
+-------------------------------------------------------------- |
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Brake Pad Set BP-410 | 25 | 240.00 | 6,000.00
+2 | Brake Disc 240mm | 100 | 990.00 | 99,000.00
+3 | Wiper Motor 12V | 40 | 1,859.00 | 74360.00 '
+--------------------------------------------------------------
+उप योग / Sub Total : 179360.00
+सीजीएसटी / CGST @ 9% : 16142.40
+एसजीएसटी / SGST @ 9% : 16,142.40 |
+कुल देय / Total Payable : ₹ 211,644.80 ~
+Authorised Signatory

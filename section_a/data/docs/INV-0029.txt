@@ -1,0 +1,17 @@
+कर बीजक / TAX INVOICE .
+विक्रेता / Supplier : Akshar Plastics
+Plot 163, MIDC Industrial Area, New Delhi
+जीएसटीआईएन / GSTIN : 07NJXPD1277W1ZP    राज्य कोड / State Code: 07
+बीजक सं. / Inv N0. : AP/26-27/312        दिनांक / Dt : 2026-05-24
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0028
+-------------------------------------------------------------- .
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Coolant Pump CP-5 | 500 | 1862.00 | 931000.00
+2 | Tie Rod End TR-2 | 40 | 423.50 | 16,940.00
+3 | Fuel Pump Assy FP-2 | 40 | 2467.50 | 98700.00
+--------------------------------------------------------------
+उप योग / Sub Total : 1,046,640.00 ~
+आईजीएसटी / IGST @ 18% : 188,395.20
+कुल देय / Total Payable : ₹ 1235035.20
+Authorised Signatory .

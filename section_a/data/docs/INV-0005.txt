@@ -1,0 +1,18 @@
+कर बीजक / TAX INVOICE
+विक्रेता / Supplier : Bharat Bearings Co
+P1ot 42, MIDC Industrial Area, Mumbai
+जीएसटीआईएन / GSTIN : 27LNXCE4915A1ZH    राज्य कोड / State Code: 27
+बीजक सं. / Inv N0. : BBC/26-27/912        दिनांक / Dt : 14 Nov 2026
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0005
+--------------------------------------------------------------
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | Fuel Pump Assy FP-2 | 60 | 2504.51 | 150270.60
+2 | Brake Pad Set BP-410 | 20 | 240.00 | 4800.00
+3 | Oil Filter OF-22 | 60 | 105.60 | 6,336.00
+--------------------------------------------------------------
+उप योग / Sub Totol : 161406.60
+सीजीएसटी / CGST @ 9% : 14,526.59
+एसजीएसटी / SGST @ 9% : 14526.59
+कुल देय / Total Payable : ₹ 190459.78
+Authorised Signatory

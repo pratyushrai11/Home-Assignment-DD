@@ -1,0 +1,16 @@
+|| TAX INVOICE ||  ORIGINAL FOR RECIPIENT
+SAHYADRI FORGINGS  (Aurangabad)
+GSTIN/UIN: 27PUSFY5374L1ZK
+Invoice # SF/26-27/778   Dated 11/06/2026
+Y0ur Order Ref: PO-2026-0039   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTION OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE    |
++----+------------------------------+-------+-----------+------+-------------+ |
+| 1  | Alternator Pulley AP-6       |    40 |    265.00 |  18% |    10600.00 |
+| 2  | Timing Belt 104T             |    60 |    594.00 |  18% |    35640.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Taxab1e Value: 46240.00
+CGST @ 9%: 4161.60
+SGST @ 9%: 4,161.60
+Invoice T0tal (INR): 54,563.20
+E. & O.E.   Subject t0 local jurisdiction

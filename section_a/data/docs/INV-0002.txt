@@ -1,0 +1,17 @@
+TAX INVOICE
+Lakshmi Auto Ancillaries
+Gat No. 404, Hosur Rd |
+GSTIN: 29LJGPK4435Z1ZR     State Code: 29
+Invoice No: LAA/26-27/414          Date: 28 Jul 2026
+8ill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0002
+----------------------------------------------------------------
+Sr  Descripti0n                     Qty      Rate        Amount
+1   Ball Bearing 6204ZZ               20      81.40      1,628.00
+2   Clutch Plate 200mm                40   1,121.00     44,840.00 |
+3   Steering Rack Boot               400     159.50      63800.00 |
+---------------------------------------------------------------- ~
+Sub Total: 110,268.00
+IGST @ 18%: 19,848.24
+Grand Tota1: Rs. 130,116.24
+Thank you for your business |

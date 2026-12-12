@@ -1,0 +1,17 @@
+|| TAX INVOICE ||  0RIGINAL FOR RECIPIENT
+KONKAN FILTERS  (Mumbai)
+G5TIN/UIN: 27UBMCM5074J1ZK |
+Invoice # KF/26-27/296   Dated 06-07-2026
+Your Order Ref: PO-2026-0010   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTION OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE    |
++----+------------------------------+-------+-----------+------+-------------+
+| 1  | Valve Spring VS-7            |   500 |     21.38 |  18% |   10,690.00 |
+| 2  | Coolant Pump CP-5            |    50 |  1,862.00 |  18% |    93100.00 | '
+| 3  | Engine Mount EM-4            |    80 |    684.00 |  18% |    54720.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Toxable Value: 158510.00
+CGST @ 9%: 14,265.90
+SGST @ 9%: 14265.90
+Invoice Total (INR): 187041.80 |
+E. & O.E.   Subject to local jurisdiction

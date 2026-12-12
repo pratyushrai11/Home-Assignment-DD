@@ -1,0 +1,17 @@
+|| TAX INV0ICE ||  ORIGINAL FOR RECIPIENT
+SUDARSHAN DIE CASTING  (Coimbatore) '
+GSTIN/UIN: 33SNTCR5624S1Z7
+Invoice # SDC/26-27/436   Dated 2026-07-21
+Your 0rder  Ref: PO-2026-0038   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DE5CRIPTION OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE    |
++----+------------------------------+-------+-----------+------+-------------+
+| 1  | Spark Plug SP-9              |    40 |     63.80 |  18% |     2552.00 |
+| 2  | Fuel Pump Assy FP-2          |   400 |  2,467.50 |  18% |  987,000.00 |
+| 3  | Engine Mount EM-4            |    40 |    792.00 |  18% |   31,680.00 |
+| 4  | Steering Rack Boot           |    80 |    159.50 |  18% |    12760.00 |
++----+------------------------------+-------+-----------+------+-------------+
+Taxablc Va1ue: 1,033,992.00 ~
+IGST @ 18%: 186118.56
+Invoice Total (INR): 1220110.56 '
+E. & O.E.   Subject  to local jurisdiction

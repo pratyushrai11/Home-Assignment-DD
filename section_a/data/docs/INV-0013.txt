@@ -1,0 +1,18 @@
+TAX INVOICE
+Rajkot Pump Industries
+Gat No. 543, Aurangabad
+GSTIN: 27TYZFG6252S1ZA     State Code: 27
+Invoice No: RPI/26-27/417          Date: 03-07-2026
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3 |
+PO Ref: PO-2026-0012 .
+----------------------------------------------------------------
+Sr  Description                      Qty      Rate         Amount .
+1   Hex Bolt M8x40 (box of 100)      250     430.50    107,625.00
+2   Valve Spring VS-7                 20      24.75        495.00
+3   Air Filter AF-10                 120     125.40      15048.00
+----------------------------------------------------------------
+Sub Total: 123,168.00
+CGST @ 9%: 11085.12
+SGST @ 9%: 11085.12
+Grand Total: Rs. 145338.24
+Thank you for your business

@@ -1,0 +1,19 @@
+|| TAX INVOICE ||  ORIGINAL FOR RECIPIENT
+DELHI AUTO COMPONENTS  (Pune) |
+GSTIN/UIN: 27HWSPJ4973J1ZJ
+Invoice # DAC/26-27/369   Dated 23/08/2026
+Your Order Ref: PO-2026-0016   Consignee: VRIDHI COMPONENTS PVT LTD (27AAACV4821M1Z3)
++----+------------------------------+-------+-----------+------+-------------+
+| SL | DESCRIPTION OF GOODS         |  QTY  | RATE/UNIT | GST% |    VALUE    |
++----+------------------------------+-------+-----------+------+-------------+
+| 1  | Brake Pad Set BP-410         |    80 |    252.00 |  18% |   20,160.00 |
+| 2  | Air Filter AF-10             |   250 |    132.00 |  18% |   33,000.00 |
+| 3  | Clutch Plate 200mm           |    20 |  1,180.00 |  28% |    23600.00 | |
++----+------------------------------+-------+-----------+------+-------------+
+Taxable Value: 76,760.00
+CGST @ 9%: 4,784.40
+SGST @ 9%: 4,784.40
+CGST @ 14%: 3,304.00
+SGST @ 14%: 3304.00
+Invoice Total (INR): 92936.80
+E. & O.E.   Subject to local jurisdiction

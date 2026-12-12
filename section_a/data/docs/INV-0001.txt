@@ -1,0 +1,18 @@
+TAX INVOICE
+Kaveri Polymers
+Gat No. 500, Mumbai
+GSTIN: 27RHSFK2608T1ZK     State Code: 27
+Invoice No: KP/26-27/887          Date: 2026-08-11
+Bíll To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+P0 Ref: PO-2026-0001
+----------------------------------------------------------------
+Sr  Description                     Qty      Rate        Amount
+1   Shock Absorber Front             150   2,062.50     309375.00
+2   Valve Spring VS-7                120      23.63       2835.60
+3   Wiper Motor 12V                   40    1859.00     74,360.00
+----------------------------------------------------------------
+Sub Total: 386,570.60
+CGST @ 9%: 34,791.35 |
+SGST @ 9%: 34791.35
+Grand Total: Rs. 456153.30
+Thank you for your business

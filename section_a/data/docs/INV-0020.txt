@@ -1,0 +1,18 @@
+TAX INVOICE
+Hyderabad Electro Parts
+Gat No. 88, Pune
+GSTIN: 27YMUPS5287A1ZT     Statc Code: 27
+Invoice No: HEP/26-27/256          Date: 10-05-2026
+Bill To: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Ref: PO-2026-0019 ~
+----------------------------------------------------------------
+Sr  Descriptíon                     Qty      Rate        Amount
+1   Alternator Pulley AP-6           195     278.25      54258.75
+2   Head Gasket HG-1.2                50     294.76      14738.00
+3   Brake Pad Set BP-410              40     240.00       9600.00
+----------------------------------------------------------------
+Sub Total: 78,596.75
+CGST @ 9%: 7073.71
+SGST @ 9%: 7073.71
+Grand Total: Rs. 92744.17
+Thank you for your business ~

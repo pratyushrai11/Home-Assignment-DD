@@ -1,0 +1,92 @@
+{
+ "train": {
+  "rows": 1500,
+  "words_min": 83,
+  "words_max": 200,
+  "words_mean": 154.3,
+  "null_rate": {
+   "doc_type": 0.037,
+   "payment_mode": 0.203,
+   "vendor_name": 0.042,
+   "gstin": 0.089,
+   "invoice_date": 0.048,
+   "total_inr": 0.064
+  },
+  "doc_type": {
+   "tax_invoice": 248,
+   "proforma_invoice": 226,
+   "credit_note": 245,
+   "debit_note": 246,
+   "delivery_challan": 234,
+   "bill_of_supply": 245
+  },
+  "payment_mode": {
+   "neft": 190,
+   "rtgs": 196,
+   "upi": 189,
+   "cheque": 211,
+   "cash": 203,
+   "credit": 206
+  }
+ },
+ "val": {
+  "rows": 200,
+  "words_min": 86,
+  "words_max": 200,
+  "words_mean": 151.1,
+  "null_rate": {
+   "doc_type": 0.035,
+   "payment_mode": 0.135,
+   "vendor_name": 0.035,
+   "gstin": 0.1,
+   "invoice_date": 0.055,
+   "total_inr": 0.065
+  },
+  "doc_type": {
+   "tax_invoice": 36,
+   "proforma_invoice": 24,
+   "credit_note": 35,
+   "debit_note": 29,
+   "delivery_challan": 34,
+   "bill_of_supply": 35
+  },
+  "payment_mode": {
+   "neft": 31,
+   "rtgs": 30,
+   "upi": 29,
+   "cheque": 25,
+   "cash": 35,
+   "credit": 23
+  }
+ },
+ "test": {
+  "rows": 200,
+  "words_min": 91,
+  "words_max": 200,
+  "words_mean": 154.4,
+  "null_rate": {
+   "doc_type": 0.045,
+   "payment_mode": 0.165,
+   "vendor_name": 0.02,
+   "gstin": 0.075,
+   "invoice_date": 0.045,
+   "total_inr": 0.075
+  },
+  "doc_type": {
+   "tax_invoice": 23,
+   "proforma_invoice": 28,
+   "credit_note": 37,
+   "debit_note": 36,
+   "delivery_challan": 33,
+   "bill_of_supply": 34
+  },
+  "payment_mode": {
+   "neft": 22,
+   "rtgs": 37,
+   "upi": 18,
+   "cheque": 31,
+   "cash": 33,
+   "credit": 26
+  }
+ }
+}

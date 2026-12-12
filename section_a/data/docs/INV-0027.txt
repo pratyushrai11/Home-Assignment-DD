@@ -1,0 +1,17 @@
+कर  बीजक / TAX INV0ICE
+विक्रेता / Supplier : Gurugram Precision
+Plot 68, MIDC Industrial Arca, Pune
+जीएसटीआईएन / GSTIN : 27KLAFP6858H1Z0    राज्य कोड / State Code: 27
+बीजक सं. / Inv No. : GP/26-27/371        दिनांक / Dt : 02 Sep 2026
+क्रेता / Buyer: Vridhi Components Pvt Ltd, Chakan, Pune  GSTIN 27AAACV4821M1Z3
+क्रय आदेश सं. / P.O. No : PO-2026-0026 .
+--------------------------------------------------------------
+क्र. | विवरण / Item | मात्रा / Qty | दर / Rate (Rs) | राशि / Amt
+1 | CV Joint Outer | 120 | 1340.00 | 160800.00
+2 | Brake Pad Set BP-410 | 60 | 264.00 | 15840.00
+--------------------------------------------------------------
+उप योग / Sub Total : 176640.00 .
+सीजीएसटी / CGST @ 9% : 15,897.60
+एसजीएसटी / SGST @ 9% : 15897.60
+कुल देय / Total Payable : ₹ 208435.20
+Auth0rised Signatory

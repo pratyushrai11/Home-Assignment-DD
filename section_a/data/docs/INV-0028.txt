@@ -1,0 +1,16 @@
+TAX INVOICE
+Vaishnavi Engineering
+Gat No. 577, Hosur Rd
+GSTIN: 29UKHFG1103E1ZS     State Code: 29
+Invoicc No: VE/26-27/125          Date: 14-10-2026
+Bill T0: Vridhi Components Pvt Ltd, Chakan MIDC, Pune  GSTIN: 27AAACV4821M1Z3
+PO Rcf: PO-2026-0027
+----------------------------------------------------------------
+Sr  Description                     Qty      Rate        Amount |
+1   Hex Bolt M8x40 (box of 100)      120     430.50     51,660.00
+2   Shock Absorber Front              20   1,968.75      39375.00
+----------------------------------------------------------------
+Sub Total: 91,035.00
+IGST @ 18%: 16386.30
+Grond Total: Rs. 107,421.30
+Thank you for your  business

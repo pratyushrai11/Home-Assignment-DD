@@ -7,4 +7,4 @@
 | C | `section_c/` | System design (Word): `Ishan_section_c.docx` (+ the script and diagram source that built it) |
 
 Python 3.11 for both code sections; each has its own `requirements.txt` (exact versions) and `.env.example`.
-Model weights (LoRA adapter) are on Hugging Face, not in this repo: https://huggingface.co/YOUR_HF_USER/qwen3-1.7b-gst-header-lora
+Model weights (LoRA adapter) are on Hugging Face, not in this repo: https://huggingface.co/pratyush1106/qwen3-1.7b-gst-header-lora

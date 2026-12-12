@@ -1,122 +1,147 @@
-# Section B — Fine-tuning a small LLM for GST invoice-header extraction
+# Section B: fine-tuning a small LLM for GST invoice header extraction
 
-Task: from the scanned text of an invoice header (80–200 words, scan errors, mixed Hindi and English
-labels) produce JSON with `doc_type`, `payment_mode`, `vendor_name`, `gstin`, `invoice_date`
-(YYYY-MM-DD) and `total_inr`, using `null` for anything not in the text.
+**Task.** Input: the OCR text of an invoice header (80–200 words, scan errors, mixed Hindi and
+English labels). Output: JSON with `doc_type`, `payment_mode`, `vendor_name`, `gstin`,
+`invoice_date` (YYYY-MM-DD) and `total_inr` (number), with `null` for anything not in the text.
 
-**Model: `Qwen/Qwen3-1.7B` + LoRA (r = 16, α = 32, all attention and MLP projections), fp16 on a free
-Colab/Kaggle T4.** Fine-tuned adapter: **https://huggingface.co/YOUR_HF_USER/qwen3-1.7b-gst-header-lora**
-_(replace after upload)_.
+**Model.** `Qwen/Qwen3-0.6B`, LoRA (r=16, alpha=32, dropout 0.05) on
+q/k/v/o/gate/up/down, trained in fp16 on a free Colab T4.
+**Adapter on Hugging Face:** `https://huggingface.co/<your-hf-user>/qwen3-0.6b-gst-header-lora` ← _fill in after upload_
 
-## Install and test (Python 3.11)
+## Folder layout
+
+```
+section_b/
+  data/train.jsonl (1500)  val.jsonl (200)  test.jsonl (200)
+  data/manual_review.csv   data/manual_review_ids.json    # 100 hand-checked rows
+  common.py          prompt, JSON parsing, normalisation, GSTIN checksum (shared by all scripts)
+  train.py           LoRA fine-tuning (plain PyTorch loop + PEFT, fp16 AMP, loss curve)
+  predict.py         python predict.py --model-dir <folder or HF repo> --input x.jsonl --output preds.jsonl
+  evaluate.py        valid-JSON share, field F1, per-field accuracy, exact match
+  scratch.py         LoRALinear from scratch (44 lines)  + tests/test_scratch.py
+  answers.md         Q1–Q4 with working
+  notebooks/train_colab.ipynb   the whole GPU run (baseline → train → eval → upload → re-test from Hub)
+  scripts/           generate_dataset.py, validate_dataset.py, make_report.py,
+                     make_tiny_model.py (offline smoke test), verify_answers.py, sample_for_review.py
+  results/           metrics_*.json, preds_*.jsonl, loss_log.csv, loss_curve.png, report.md
+```
+
+## Install (Python 3.11)
 
 ```bash
 cd section_b
 python3.11 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt            # exact versions; Colab/Kaggle use requirements-colab.txt
-python -m pytest -q tests                  # 19 tests: LoRALinear, dataset format, parsing, metrics
+pip install -r requirements.txt          # Colab/Kaggle: pip install -r requirements-colab.txt
 ```
 
-## Files
+## Run and test
 
-| File | Purpose |
-|---|---|
-| `data/generate_dataset.py` | builds `train.jsonl` (1,500), `val.jsonl` (200), `test.jsonl` (200) |
-| `data/manual_review.md`, `data/review_sample.jsonl` | the 100 hand-checked rows and what was found |
-| `scratch.py` | **LoRALinear from scratch** (45 lines, plain PyTorch); tests in `tests/test_scratch.py` |
-| `common.py` | prompt, JSON parsing, output normalisation (shared by all scripts) |
-| `train.py` | LoRA / QLoRA training loop (PEFT + PyTorch, fp16 autocast + GradScaler, loss curve) |
-| `predict.py` | `python predict.py --model-dir <folder or HF repo> --input test.jsonl --output preds.jsonl` |
-| `evaluate.py`, `report.py` | metrics, results table and error examples |
-| `notebooks/section_b_colab_kaggle.ipynb` | the whole GPU run: base eval → train → eval → upload → re-test from HF |
-| `answers.md` | Q1–Q4 with working |
-| `results/`, `runs/` | metrics, predictions, loss curve and training log from the GPU run |
+```bash
+python scripts/generate_dataset.py --out data --train 1500 --val 200 --test 200 --seed 7   # re-creates the data exactly
+python scripts/validate_dataset.py --data data          # automatic checks, must print FAILED rows: 0
+python -m pytest -q tests/                              # LoRALinear tests (11 tests)
+python scripts/verify_answers.py                        # numeric check of answers.md
+
+# offline smoke test of the full pipeline on CPU (random tiny model, ~1 min, results meaningless)
+python scripts/make_tiny_model.py --out /tmp/tiny-qwen3
+python train.py --model /tmp/tiny-qwen3 --out /tmp/tiny-adapter --results /tmp/tiny-results --max-steps 10
+python predict.py --model-dir /tmp/tiny-adapter --input data/test.jsonl --output /tmp/p.jsonl --limit 8
+
+# real run (GPU): open notebooks/train_colab.ipynb in Colab or Kaggle with a T4 and run all cells, or:
+python predict.py  --model-dir Qwen/Qwen3-0.6B --input data/test.jsonl --output results/preds_base.jsonl
+python evaluate.py --gold data/test.jsonl --pred results/preds_base.jsonl --name base --out results/metrics_base.json
+python train.py    --model Qwen/Qwen3-0.6B --out outputs/qwen3-0.6b-gst-lora --epochs 2
+python predict.py  --model-dir outputs/qwen3-0.6b-gst-lora --input data/test.jsonl --output results/preds_finetuned.jsonl
+python evaluate.py --gold data/test.jsonl --pred results/preds_finetuned.jsonl --name finetuned --out results/metrics_finetuned.json
+python predict.py  --model-dir <hf-user>/qwen3-0.6b-gst-header-lora --input data/test.jsonl --output results/preds_hub.jsonl
+python scripts/make_report.py --base results/metrics_base.json --ft results/metrics_finetuned.json --hub results/metrics_hub.json
+```
+
+`predict.py` detects a LoRA adapter (folder or Hub repo with `adapter_config.json`), loads the
+base model named in it, applies and merges the adapter, and decodes greedily in batches. It
+uses CUDA, then Apple MPS, then CPU. It writes exactly one `{"id", "output"}` line per input row,
+in input order, even if a batch fails. A side file `<output>.raw.jsonl` keeps the raw text.
 
 ## How the data was made
 
-`python data/generate_dataset.py` (deterministic; seeds 11/22/33). The generator uses templates, not an
-LLM, so every label is known exactly and can be checked automatically.
+There was no LLM to call, so the data comes from a **seeded, label-first generator**
+(`scripts/generate_dataset.py`) rather than from free LLM generation. That gives us control
+over label correctness and the null rate.
 
-* **Documents:** the six document types, each with several title styles in English, Hindi or both
-  (e.g. `कर बीजक / TAX INVOICE`, `जमा पत्र (CREDIT NOTE)`, `CHALLAN (NOT A TAX INVOICE)`, `बिल ऑफ सप्लाई`).
-* **Labels:** three label styles per document: English, Hindi only, or bilingual
-  (`दिनांक / Date`, `भुगतान विधि / Payment Mode`, `कुल राशि / Grand Total`).
-* **Formats:** nine date formats, including Hindi month names (`11 सितंबर 2026`) and two-digit years.
-  Amounts appear with Indian grouping (`1,23,456.00`), western grouping, spaces or none, and `₹ / Rs. / INR / रु.`.
-  GSTINs are valid (mod-36 checksum), sometimes printed with spaces.
-* **Scan errors:** applied to labels and filler at a per-document rate of 0–9%: O/0, l/1, S/5, B/8, rn/m, stray `~ | ' .` marks.
-* **Distractors:** the buyer's name and GSTIN; PO date, due date and "Against Invoice … dated …" on
-  credit and debit notes; taxable value, CGST/SGST/IGST amounts and round-off next to the grand total;
-  item lines that add up exactly to the taxable value; bank details (never mentioning NEFT or RTGS);
-  "Credit Note" titles versus credit as a payment mode.
-* **Nulls:** fields left out on purpose: doc_type 4%, payment_mode 22%, vendor 4%, GSTIN 10%,
-  date 4–5%, total 5–6%. A null field is really absent; the generator asserts this for payment, date and total.
-* **Length:** 81–200 words, mean about 154 (padded with realistic footer text towards a random target length).
-* **Generalisation:** 8 of the 40 vendor-name stems appear only in val/test.
+1. **Sample the label first.** Doc type (6 classes, tax_invoice ~40%), payment mode (6 classes,
+   ~18% null), supplier name, a GSTIN with a **valid checksum** and a real state code, a date
+   between Apr 2024 and Dec 2026, and amounts (taxable + GST at 0/5/12/18/28%; IGST for other
+   states, CGST+SGST for state 27; sometimes rounded off). Each field is set to `null` on
+   purpose 4–18% of the time, and then it is **really absent** from the text.
+2. **Render a header that states exactly those facts**, with realistic **distractors**: the
+   buyer's name and GSTIN, PO date and due date, taxable value and tax amounts next to the grand
+   total, amount in words, bank account and IFSC, e-way bill and vehicle numbers, terms, CIN/PAN.
+3. **Mix languages and formats.** Captions come in English, Hindi (Devanagari) and Hinglish
+   (`कर बीजक`, `दिनांक`, `कुल राशि`, `जीएसटीआईएन`, `उधार`, `नकद`…). About 6% of vendor names are in
+   Devanagari. There are 11 date formats, including Devanagari digits (`१४/०५/२०२६`), and
+   amounts in Indian or western grouping with `Rs.`, `₹`, `INR`, `रु.` and `/-`.
+4. **Add OCR noise** (0–5% of characters): `O→0`, `l→1`, `S→5`, `rn↔m`, doubled letters, merged
+   words, case flips, stray `|`, odd line breaks, and numbers split by a space. Noise never
+   touches the characters of a target value, apart from reversible formatting (spaces or
+   hyphens inside a GSTIN, split digits). So every label can be recovered from the text.
+5. **Length and splits.** Filler lines bring each header to a random 80–200 words (mean ~140).
+   About 60% of test vendors use name prefixes that never appear in training, plus some
+   held-out name cores, so the test set measures generalisation. No input appears in two splits.
 
-**Checks:** automatic checks run for every row (each non-null label is visible in the text, absent fields are
-absent, 80–200 words, no duplicate vendor/date/total across splits). Then 100 rows (40 train, 30 val, 30 test) were
-read by hand against their labels; see `data/manual_review.md`. The review found one labelling rule to fix
-(a missing title while "Credit Note No" was printed: now labelled with that type, 12 rows changed) and two
-realism problems, which were fixed before the final data was produced. After the fixes, all 100 reviewed rows were
-correct.
+**Checks.** `validate_dataset.py` checks the schema, label values, word count, unique ids,
+cross-split leakage, the GSTIN checksum, and that each non-null GSTIN, vendor name and total
+appears in the text. Result: **0 failing rows** in all 1,900.
+**Manual check.** 100 rows (60 train, 20 val, 20 test; fixed seed, ids in
+`data/manual_review_ids.json`) were read one by one against their labels, with every null
+confirmed absent from the text. All 100 were correct; the log with notes on hard cases is in
+`data/manual_review.csv`. Hard cases found: a bare "Credit" token as the only payment cue;
+totals missing while the taxable value and tax are present (label null, the model must not add
+them up); OCR noise corrupting non-target numbers such as "IGST @122%". This review was done by
+the AI assistant that built the generator. Re-check a sample yourself before relying on it.
 
-## How both models are tested
+## How the models were tested
 
-Base and fine-tuned models go through **the same script and the same prompt** (`common.SYSTEM_PROMPT`,
-Qwen3 chat template, `enable_thinking=False`, greedy decoding, max 160 new tokens):
+Both models get **the same prompt** (`common.SYSTEM_PROMPT`, chat template with
+`enable_thinking=False`), greedy decoding and up to 160 new tokens, on the same 200-row test set.
+- **Valid JSON:** share of raw generations that are one strict JSON object (after removing an
+  optional code fence). Salvaged objects are scored for fields but do not count as valid.
+- **Field F1 (micro):** a non-null predicted field is a positive (TP if correct, FP if wrong or
+  if gold is null); a gold non-null field that is missed or wrong is an FN. Comparison: vendor
+  name ignores case, spaces and `.`/`,`; total within ₹0.01; the rest is exact after
+  normalisation (GSTIN without spaces, lower-case enums).
+- **Exact match:** all 6 fields correct, nulls included.
+- **Hugging Face test:** after upload, the notebook deletes the local cache, runs
+  `predict.py --model-dir <hf-repo>` so the adapter is downloaded from the Hub, and scores it
+  again (`metrics_hub.json`). This must match the local adapter's score.
 
-```bash
-# base model, no fine-tuning (zero-shot)
-python predict.py --model-dir Qwen/Qwen3-1.7B --input data/test.jsonl --output results/preds_base.jsonl
-python evaluate.py --gold data/test.jsonl --pred results/preds_base.jsonl --name "Qwen3-1.7B base" --out results/base.json
-# fine-tune (T4, fp16)
-python train.py --model Qwen/Qwen3-1.7B --out runs/qwen3-1.7b-gst-lora
-# fine-tuned, from the local folder and again from Hugging Face after upload
-python predict.py --model-dir runs/qwen3-1.7b-gst-lora --input data/test.jsonl --output results/preds_finetuned.jsonl
-python predict.py --model-dir YOUR_HF_USER/qwen3-1.7b-gst-header-lora --input data/test.jsonl --output results/preds_finetuned_from_hf.jsonl
-python evaluate.py --gold data/test.jsonl --pred results/preds_finetuned.jsonl --name "Qwen3-1.7B + LoRA" --out results/finetuned.json
-python report.py --base results/base.json --finetuned results/finetuned.json --gold data/test.jsonl --n-errors 5
-```
+## Results
 
-`predict.py` detects a PEFT adapter (local folder or Hugging Face repo with `adapter_config.json`),
-loads its base model and merges the adapter. A plain model id (the base model) is run as is.
-**Testing on Hugging Face:** after uploading, the notebook deletes the local cache, runs `predict.py`
-with the Hub repo id (a fresh download), and checks that the scores match the local run
-(`results/finetuned_from_hf.json`).
+> **To fill in from the real run.** Run `scripts/make_report.py` after the notebook and paste
+> `results/report.md` here. Do not edit the numbers by hand.
 
-**Metrics** (`evaluate.py`):
-* **Valid JSON:** share of raw generations that parse as a JSON object.
-* **Field F1:** per field, TP = a correct non-null value; FP = a non-null prediction that is wrong or where the gold is null; FN = a non-null gold value that is missed or wrong. F1 = 2TP/(2TP+FP+FN). Reported as the macro average over the 6 fields, plus micro.
-* **Exact match:** all six fields right, including nulls.
-
-Outputs are normalised the same way for both models before scoring: label spelling, date and amount
-formats, GSTIN spaces. Valid JSON is measured on the raw text, before normalisation.
-
-## Results (test set, 200 rows)
-
-> Filled from `results/report.md` after the GPU run. Numbers below are placeholders until then.
-
-| Model | Valid JSON | Field F1 (macro) | Exact match |
+| Model | Valid JSON | Field F1 (micro) | Exact match |
 |---|---|---|---|
-| Qwen3-1.7B base (zero-shot) | _tbd_ | _tbd_ | _tbd_ |
-| Qwen3-1.7B + LoRA (ours) | _tbd_ | _tbd_ | _tbd_ |
+| Qwen3-0.6B base (no fine-tuning) | _tbd_ | _tbd_ | _tbd_ |
+| Qwen3-0.6B + LoRA (ours) | _tbd_ | _tbd_ | _tbd_ |
+| Same adapter loaded from HF Hub | _tbd_ | _tbd_ | _tbd_ |
 
-Per-field F1: _paste the second table from `results/report.md`._
-Loss curve: `runs/qwen3-1.7b-gst-lora/loss_curve.png` (train loss per step, validation loss every 25 steps).
-Training setup: 2 epochs, effective batch 16 (4 × 4 accumulation), lr 2e-4 cosine with 5% warm-up,
-LoRA dropout 0.05, max length 1,024 tokens, gradient checkpointing, fp16 autocast with dynamic loss
-scaling (LoRA weights kept in fp32), AdamW.
+Loss curve: `results/loss_curve.png` (train loss every 5 steps, val loss every 25 steps).
 
-### Five examples where the fine-tuned model was wrong
+### 5 examples where the fine-tuned model was wrong, and why
 
-_`report.py` prints five varied errors with the input text, gold and prediction. Paste them here and write
-one line on why each went wrong (e.g. picked the due date, took the buyer GSTIN, read the taxable value
-instead of the total, OCR-damaged label, credit note vs credit payment)._
+_Filled from `results/report.md` (first 5 rows of `errors` in `metrics_finetuned.json`)._
 
-## Implementation notes
+## LoRALinear from scratch (`scratch.py`)
 
-* **Loss** only on the answer tokens: prompt tokens are masked with -100, and the end-of-turn token is included so the model learns to stop.
-* **fp16 on T4:** the base model is loaded in fp16 and the trainable LoRA weights are cast to fp32 so that `GradScaler` can unscale them. If a model overflows in fp16, the run stops with a clear message; `--base-dtype fp32` keeps fp16 autocast but stores the frozen weights in fp32.
-* **QLoRA:** `--qlora` loads the base in 4-bit NF4 with double quantization and fp16 compute (needed for models over 2B). This path needs a CUDA GPU and was not run in my CPU-only sandbox; the default LoRA path is the one used for the results.
-* **What was verified without a GPU:** the training, prediction, evaluation and report code was run end to end on CPU with a tiny randomly initialised Qwen3-architecture model and a BPE tokenizer trained on this data (the real weights could not be downloaded in that sandbox). Over-fitting 8 rows gave 100% exact match through `predict.py`, which confirms that prompt masking, the end-of-turn token, decoding and parsing line up.
+`LoRALinear(base, r, alpha)`: the base `nn.Linear` is frozen. `lora_A` (r × in) uses Kaiming
+uniform init and `lora_B` (out × r) starts at zero, so the layer starts identical to `base`.
+`forward = base(x) + (alpha/r)·x@Aᵀ@Bᵀ`, with no dropout. `merge()` adds `(alpha/r)·B@A` into
+`base.weight` once and sets `merged=True`; a merged forward does not add the update again.
+`unmerge()` subtracts it. Both are idempotent. The tests cover shapes and init, the formula
+with extra batch dims, which parameters train, gradient flow, merge→unmerge round-trip within
+1e-5 (with and without bias), the merged weight value, dtype, and invalid rank.
+
+## Theory questions
+
+See `answers.md`. Q1 total = **9,232,384** trainable parameters (329,728 per layer), checked
+with PEFT on the meta device.

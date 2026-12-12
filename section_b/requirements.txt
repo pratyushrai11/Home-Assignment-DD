@@ -1,12 +1,12 @@
-# Python 3.11. Direct dependencies with exact versions (tested together on Linux; torch has macOS wheels).
+# Section B: Python 3.11. Exact versions used to build and test this folder.
 torch==2.15.0
 transformers==5.27.1
 peft==0.22.0
 accelerate==1.16.0
-bitsandbytes==0.51.0; platform_system == "Linux"
 huggingface_hub==2.7.0
 tokenizers==0.23.3
 safetensors==0.8.0
+Jinja2==3.1.6
 numpy==2.4.6
 matplotlib==3.11.2
 pytest==9.2.0

@@ -1,116 +1,120 @@
-"""Score predictions against gold.
+"""Score predictions against gold labels.
 
-    python evaluate.py --gold data/test.jsonl --pred preds.jsonl [--name finetuned] [--out results/finetuned.json]
+    python evaluate.py --gold data/test.jsonl --pred results/preds_finetuned.jsonl \
+        --name finetuned --out results/metrics_finetuned.json
 
-Metrics:
-  valid_json   share of raw generations that parse as a JSON object (from <pred>.raw.jsonl; if that file is
-               missing, every row is counted as valid)
-  schema_valid share of raw JSON objects that have exactly the 6 keys with allowed values/types
-  field F1     per field: TP = non-null prediction equal to a non-null gold value; FP = non-null prediction
-               that is wrong or where gold is null; FN = non-null gold that is missed or wrong.
-               F1 = 2TP / (2TP + FP + FN). field_f1_macro = mean over the 6 fields; field_f1_micro pools counts.
-  exact_match  share of rows where all 6 fields equal gold (null must match null)
-Comparison: vendor_name case/space-insensitive, total_inr within 0.01, other fields exact (after normalisation).
+Metrics
+* valid_json   share of rows whose raw generation was one strict JSON object
+               (read from <pred>.raw.jsonl written by predict.py).
+* field_f1     micro F1 over the 6 fields. A non-null prediction is a "positive":
+               TP = non-null and correct, FP = non-null and wrong (or gold is null),
+               FN = gold non-null and prediction null or wrong. Per-field F1 too.
+* field_acc    per-field accuracy where predicting null for a null gold counts as correct.
+* exact_match  share of rows where all 6 fields are correct.
+Comparison: vendor_name case/space/punctuation-insensitive, total_inr within 0.01,
+everything else exact after normalisation.
 """
 from __future__ import annotations
 
 import argparse
 import json
 import re
+import sys
 from pathlib import Path
 
-from common import DOC_TYPES, FIELDS, PAY_MODES, normalize_output
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import FIELDS, normalize_output  # noqa: E402
 
 
-def load(p):
-    return [json.loads(l) for l in Path(p).read_text(encoding="utf-8").splitlines() if l.strip()]
+def _norm_name(s: str) -> str:
+    return re.sub(r"[\s.,]+", " ", s).strip().casefold()
 
 
-def same(field, p, g) -> bool:
-    if p is None or g is None:
-        return p is None and g is None
+def same(field: str, gold, pred) -> bool:
+    if gold is None or pred is None:
+        return gold is None and pred is None
     if field == "total_inr":
-        return abs(float(p) - float(g)) <= 0.01
+        try:
+            return abs(float(gold) - float(pred)) <= 0.01
+        except (TypeError, ValueError):
+            return False
     if field == "vendor_name":
-        return re.sub(r"\s+", " ", str(p)).strip().casefold() == re.sub(r"\s+", " ", str(g)).strip().casefold()
-    return p == g
+        return _norm_name(str(gold)) == _norm_name(str(pred))
+    return str(gold) == str(pred)
 
 
-def schema_ok(obj) -> bool:
-    if not isinstance(obj, dict) or set(obj) != set(FIELDS):
-        return False
-    ok = (obj["doc_type"] in DOC_TYPES or obj["doc_type"] is None) and \
-         (obj["payment_mode"] in PAY_MODES or obj["payment_mode"] is None) and \
-         (obj["total_inr"] is None or (isinstance(obj["total_inr"], (int, float)) and not isinstance(obj["total_inr"], bool)))
-    for k in ("vendor_name", "gstin", "invoice_date"):
-        ok &= obj[k] is None or isinstance(obj[k], str)
-    return bool(ok)
-
-
-def score(gold_rows, pred_rows, raw_rows=None) -> dict:
-    preds = {r["id"]: normalize_output(r.get("output")) for r in pred_rows}
-    raw = {r["id"]: r for r in (raw_rows or [])}
-    counts = {f: {"tp": 0, "fp": 0, "fn": 0, "acc": 0} for f in FIELDS}
-    exact, valid, schema, errors = 0, 0, 0, []
+def score(gold_rows: list[dict], pred_rows: dict[str, dict], raw_valid: dict[str, bool] | None) -> dict:
+    tp = {f: 0 for f in FIELDS}
+    fp = dict(tp)
+    fn = dict(tp)
+    acc = dict(tp)
+    exact = 0
+    errors = []
     for g in gold_rows:
-        gid, gold = g["id"], normalize_output(g["output"])
-        pred = preds.get(gid, normalize_output(None))
-        if gid in raw:
-            valid += bool(raw[gid]["valid_json"])
-            from common import parse_json
-            schema += schema_ok(parse_json(raw[gid]["raw"]))
-        else:
-            valid += gid in preds
-            schema += gid in preds
-        wrong = []
+        gold = normalize_output(g["output"])
+        pred = normalize_output(pred_rows.get(g["id"], {}).get("output"))
+        row_ok = True
         for f in FIELDS:
-            p, t = pred[f], gold[f]
-            ok = same(f, p, t)
-            c = counts[f]
-            c["acc"] += ok
-            if p is not None and t is not None and ok:
-                c["tp"] += 1
-            else:
-                if p is not None:
-                    c["fp"] += 1
-                if t is not None:
-                    c["fn"] += 1
-            if not ok:
-                wrong.append(f)
-        exact += not wrong
-        if wrong:
-            errors.append({"id": gid, "wrong_fields": wrong, "gold": {f: gold[f] for f in wrong},
-                           "pred": {f: pred[f] for f in wrong}})
+            ok = same(f, gold[f], pred[f])
+            acc[f] += ok
+            row_ok &= ok
+            if pred[f] is not None:
+                tp[f] += ok
+                fp[f] += not ok
+            if gold[f] is not None and not ok:
+                fn[f] += 1
+        exact += row_ok
+        if not row_ok:
+            errors.append({"id": g["id"], "gold": gold, "pred": pred,
+                           "wrong_fields": [f for f in FIELDS if not same(f, gold[f], pred[f])]})
     n = len(gold_rows)
-    per = {}
-    for f, c in counts.items():
-        d = 2 * c["tp"] + c["fp"] + c["fn"]
-        per[f] = {"f1": round(2 * c["tp"] / d, 4) if d else 1.0, "accuracy": round(c["acc"] / n, 4), **{k: c[k] for k in ("tp", "fp", "fn")}}
-    tp, fp, fn = (sum(c[k] for c in counts.values()) for k in ("tp", "fp", "fn"))
-    return {"n": n, "valid_json": round(valid / n, 4), "schema_valid": round(schema / n, 4),
-            "field_f1_macro": round(sum(v["f1"] for v in per.values()) / len(per), 4),
-            "field_f1_micro": round(2 * tp / (2 * tp + fp + fn), 4) if tp + fp + fn else 1.0,
-            "exact_match": round(exact / n, 4), "per_field": per, "errors": errors}
+
+    def f1(t, p, m):
+        return 0.0 if t == 0 else 2 * t / (2 * t + p + m)
+
+    T, P, M = sum(tp.values()), sum(fp.values()), sum(fn.values())
+    if raw_valid is not None:
+        valid = sum(raw_valid.get(g["id"], False) for g in gold_rows) / n
+    else:
+        valid = sum(g["id"] in pred_rows for g in gold_rows) / n
+    return {
+        "n": n,
+        "valid_json": round(valid, 4),
+        "field_f1_micro": round(f1(T, P, M), 4),
+        "field_f1": {f: round(f1(tp[f], fp[f], fn[f]), 4) for f in FIELDS},
+        "field_acc": {f: round(acc[f] / n, 4) for f in FIELDS},
+        "exact_match": round(exact / n, 4),
+        "errors": errors,
+    }
 
 
-def main():
+def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--gold", required=True)
     ap.add_argument("--pred", required=True)
-    ap.add_argument("--raw", default=None, help="default: <pred>.raw.jsonl if it exists")
     ap.add_argument("--name", default="model")
     ap.add_argument("--out", default=None)
-    a = ap.parse_args()
-    raw_path = Path(a.raw or a.pred + ".raw.jsonl")
-    res = score(load(a.gold), load(a.pred), load(raw_path) if raw_path.exists() else None)
-    res = {"name": a.name, "pred_file": a.pred, **res}
-    summary = {k: res[k] for k in ("name", "n", "valid_json", "schema_valid", "field_f1_macro", "field_f1_micro", "exact_match")}
-    summary["per_field_f1"] = {f: v["f1"] for f, v in res["per_field"].items()}
-    print(json.dumps(summary, indent=1))
-    if a.out:
-        Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-        Path(a.out).write_text(json.dumps(res, indent=1, ensure_ascii=False))
-        print(f"wrote {a.out}")
+    args = ap.parse_args()
+    gold = [json.loads(line) for line in open(args.gold, encoding="utf-8") if line.strip()]
+    preds = {}
+    for line in open(args.pred, encoding="utf-8"):
+        if line.strip():
+            r = json.loads(line)
+            preds[r["id"]] = r
+    raw_path = Path(args.pred + ".raw.jsonl")
+    raw_valid = None
+    if raw_path.exists():
+        raw_valid = {}
+        for line in raw_path.open(encoding="utf-8"):
+            r = json.loads(line)
+            raw_valid[r["id"]] = bool(r["valid_json"])
+    res = score(gold, preds, raw_valid)
+    res["name"] = args.name
+    summary = {k: v for k, v in res.items() if k != "errors"}
+    print(json.dumps(summary, indent=2))
+    if args.out:
+        Path(args.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.out).write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
 if __name__ == "__main__":
